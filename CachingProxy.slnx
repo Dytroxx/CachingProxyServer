@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CachingProxy.AppHost/CachingProxy.AppHost.csproj" />
+  <Project Path="CachingProxy.ServiceDefaults/CachingProxy.ServiceDefaults.csproj" />
+  <Project Path="CachingProxy/CachingProxy.csproj" />
+  <Project Path="CachingProxy.Tests/CachingProxy.Tests.csproj" />
+  <Project Path="CachingProxy.AppHost.Tests/CachingProxy.AppHost.Tests.csproj" />
+</Solution>

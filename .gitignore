@@ -1,0 +1,70 @@
+# Build outputs
+bin/
+obj/
+out/
+publish/
+artifacts/
+nupkg/
+
+# NuGet
+*.nupkg
+*.snupkg
+/packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+riderModule.iml
+_ReSharper.Caches/
+
+# User-specific files
+*.rsuser
+*.userprefs
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+coveragereport/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment and secrets
+.env
+.env.*
+appsettings.Local.json
+appsettings.Production.json
+secrets.json
+*.pfx
+*.key
+
+# Aspire
+.aspire/
+.dcproj.user
+
+# Misc
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
