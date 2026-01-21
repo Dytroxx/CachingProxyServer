@@ -1,6 +1,7 @@
 # Caching Proxy
 
 A .NET 10 + .NET Aspire caching HTTP proxy that forwards requests to an origin server and caches GET/HEAD responses to disk.
+This project was inspired by the [roadmap.sh](https://roadmap.sh/projects/caching-server) projects section.
 
 ## Architecture
 
